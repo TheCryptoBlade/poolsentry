@@ -76,7 +76,8 @@ export const NETWORKS: Record<NetworkId, NetworkConfig> = {
     explorerToken: (a) => `https://basescan.org/token/${a}`,
     explorerName: "BaseScan",
     gtPool: (a) => `https://www.geckoterminal.com/base/pools/${a}`,
-    addressRe: /^0x[0-9a-fA-F]{40}$/,
+    // 20-byte pool address, or 32-byte pool id (e.g. Uniswap v4)
+    addressRe: /^0x([0-9a-fA-F]{40}|[0-9a-fA-F]{64})$/,
   },
 };
 
