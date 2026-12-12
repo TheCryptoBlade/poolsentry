@@ -2,7 +2,7 @@
 
 > Watches fresh Solana pools and flags risk before you ape.
 
-**Live demo:** _LIVE_URL_PLACEHOLDER_ · **Demo video:** _VIDEO_URL_PLACEHOLDER_
+**Live demo:** https://poolsentry.netlify.app · **Demo video:** (coming soon)
 
 Built for the CoinGecko API x Superteam **Long Tail** hackathon (AI Agents track). Everything in this repo was built during the hackathon (December 2026).
 
@@ -65,8 +65,8 @@ Data is attributed as **"Data: CoinGecko API / GeckoTerminal"** in the feed, in 
 Requires Node 20+ and a CoinGecko Pro API key (the hackathon Analyst key works).
 
 ```bash
-git clone _REPO_URL_PLACEHOLDER_
-cd new-pool-alert-agent
+git clone https://github.com/TheCryptoBlade/poolsentry.git
+cd poolsentry
 npm install
 cp .env.example .env.local     # then put your key in COINGECKO_API_KEY
 npm run build && npm start     # or: npm run dev
