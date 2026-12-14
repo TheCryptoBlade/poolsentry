@@ -2,7 +2,7 @@
 
 > Watches fresh Solana pools and flags risk before you ape.
 
-**Live demo:** https://poolsentry.netlify.app · **Demo video:** (coming soon)
+**Live demo:** https://poolsentry.netlify.app · **Demo video:** https://x.com/TheCryptoBlade/status/2132489360637321419
 
 Built for the CoinGecko API x Superteam **Long Tail** hackathon (AI Agents track). Everything in this repo was built during the hackathon (December 2026).
 
